@@ -8,9 +8,9 @@ For platform specific information (e.g. Linux, MacOS, Windows), these are all se
 | ------- | ------- | --------- |
 | Plugin Name | napari hub API | The python package name of the plugin (not the hub display name). |
 | Analysis Status | napari-hub-cli tool | SUCCESS if everything worked as expected, or ERROR_MSG if there is a failure. |
-| Repository URL | ? | The link to the source code of the plugin |
-| Has explicit version in configuration files | | |
-| Plugin version | | |
+| Repository URL | napari hub API | The link to the source code of the plugin. |
+| Has explicit version in configuration files | plugin's setup files (`pyproject.toml`, `setup.cfg`, `setup.py`) | `True` if there is a version listed for the plugin in the configuration files, `False` otherwise. |
+| Plugin version | plugin's setup files | The version of the plugin checked that the `napari-hub-cli` was run on. |
 | CLI Tool Version | | |
 | Execution Timestamp | | |
 | Supported Platforms | | |
