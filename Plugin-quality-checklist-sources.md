@@ -16,7 +16,7 @@ For platform specific information (e.g. Linux, MacOS, Windows), these are all se
 | Supported Platforms | plugin's configuration files | A text version of the Has explicit Linux/MacOS/Windows support |
 | Supported Python versions | plugin's configuration files | The major Python versions listed in the project configuration files. (3, 9) represents Python 3.9 support, for example.|
 | Plugin engine version | plugin's configuration files | The version of the napari engine used by the plugin (`npe1` or `npe2`). | 
-| Number of Installed Dependencies | pip based dependency solver | The sum total amount of direct and indirect python packages that would be required to be installed for this plugin. If the plugin's dependencies cannot be retrived (versions errors or incompatibility), `Failed to resolve dependencies` is displayed. |
+| Number of Installed Dependencies | pip based dependency solver | The sum total amount of direct and indirect python packages that would be required to be installed for this plugin. If the plugin's dependencies cannot be retrieved (versions errors or incompatibility), `Failed to resolve dependencies` is displayed. |
 | Codecov results | Codecov API | The total coverage rate of tests for the main/master branch of the plugin as reported by codecov.io.|
 | Number of analyzed Python files | plugins's source code | The number of python files in the project which were analyzed. |
 
@@ -61,7 +61,6 @@ For platform specific information (e.g. Linux, MacOS, Windows), these are all se
 | ------- | ------- | --------- |
 | Has no dependencies to PySide2 or PyQt5 | plugin's configuration files |`True` if the plugin does not specify any dependencies to any `PyQt` or `Pyside` (e.g. `PySide2`, `PyQt5/6`). |
 | Has no code reference to PySide2 or PyQt5 | plugin's source code | `True` if the plugin does not directly import from `Pyside` or `PyQt` anywhere in the `.py` files. |
-| Has no NPE1 hook | plugin's source code | `True` if the plugin does not contain NPE1 hooks in the source code. |
 
 ## Plugin is designed for npe2
 
@@ -69,3 +68,4 @@ For platform specific information (e.g. Linux, MacOS, Windows), these are all se
 | ------- | ------- | --------- |
 | Is NPE2 plugin | Yaml NPE2 file | `True` if the plugin contains a NPE2 yaml manifest referenced in the plugin's configuration files. |
 | Is not hybrid (is NPE1 or NPE2, not both) | plugin's source code | `True` if the plugin doesn't contain NPE1 hooks and a NPE2 manifest. |
+| Has no NPE1 hook | plugin's source code | `True` if the plugin does not contain NPE1 hooks in the source code. |
