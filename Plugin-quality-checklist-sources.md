@@ -15,7 +15,7 @@ For platform specific information (e.g. Linux, MacOS, Windows), these are all se
 | Execution Timestamp | `napari-hub-cli` tool | The date and time at which the plugin started to be analyzed at |
 | Supported Platforms | plugin's configuration files | A text version of the Has explicit Linux/MacOS/Windows support |
 | Supported Python versions | plugin's configuration files | The major Python versions listed in the project configuration files. (3, 9) represents Python 3.9 support, for example.|
-| Plugin engine version | plugin's configuration files | The version of the napari engine used by the plugin (`npe1` or `npe2`). | 
+| Plugin engine version | plugin's configuration files | The version of the napari engine used by the plugin (`npe1` or `npe2`). |
 | Number of Installed Dependencies | pip based dependency solver | The sum total amount of direct and indirect python packages that would be required to be installed for this plugin. If the plugin's dependencies cannot be retrieved (versions errors or incompatibility), `Failed to resolve dependencies` is displayed. |
 | Codecov results | Codecov API | The total coverage rate of tests for the main/master branch of the plugin as reported by codecov.io.|
 | Number of analyzed Python files | plugins's source code | The number of python files in the project which were analyzed. |
