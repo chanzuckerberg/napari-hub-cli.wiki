@@ -4,7 +4,7 @@ The plugin metadata checklist is split into parts:
 
 | Output                                      | Primary source                                                           | Secondary source | Description                                                                                       |
 | ------------------------------------------- | ------------------------------------------------------------------------ | ---------------- | ------------------------------------------------------------------------------------------------- |
-| Has explicit version in configuration files | plugin's configuration files (`pyproject.toml`, `setup.cfg`, `setup.py`) | `n/a`            | `True` if there is a version listed for the plugin in the configuration files, `False` otherwise. |
+| Has explicit version in configuration files | plugin's configuration files (`pyproject.toml`, `setup.cfg`, `setup.py`) | `n/a`            | `True` if there is a version listed for the plugin in the configuration files, `False` otherwise. Versions automatically created from the git/svn information are not considered as being explicit in the plugin's configuration files. |
 | Plugin version                              | plugin's configuration files (`pyproject.toml`, `setup.cfg`, `setup.py`) | `n/a`            | The version of the plugin checked that the `napari-hub-cli` was run on.                           |
 
 ## Suggested plugin metadata
