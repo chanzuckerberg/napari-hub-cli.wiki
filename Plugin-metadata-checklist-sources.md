@@ -11,7 +11,7 @@ The plugin metadata checklist is split into parts:
 
 | Output                | Primary source               | Secondary source                 | Description                                                                                                                                                           |
 | --------------------- | ---------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Display Name          | ```npe2 - napari.manifest``` | ```n/a```                 | `True` if a user facing name of the plugin is specified, as `display_name` in their npe2 manifest file.                |
+| Display Name          | ```npe2 - napari.manifest``` | ```n/a```                 | `True` if a user facing name of the plugin is specified as `display_name` in their npe2 manifest file.                |
 | Summary Sentence      | ```PyPI``` setup             | ```.napari-hub/config.yml```     | `True` if the `summary` key is specified in the `PyPI` setup files or `summary` in the `.napari-hub.config.yml`                                                       |
 | Source Code           | ```PyPI``` setup             | ```n/a```                        | `True` if there is a `Source Code` link in the `project_urls` key of the `PyPI` setup files.                                                                          |
 | Author Name           | ```PyPI``` setup             | ```.napari-hub/config.yml```     | `True` if the `author` key is specified in the `PyPI` setup files or `authors` in the `.napari-hub.config.yml`                                                        |
