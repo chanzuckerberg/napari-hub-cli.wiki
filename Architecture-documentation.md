@@ -1,1 +1,1 @@
-Please see [https://github.com/chanzuckerberg/napari-hub-cli/blob/develop/docs/dev/architecture.md](architecture.md) for developer documentation about the internal workings of the napari hub CLI.
+Please see [architecture.md](https://github.com/chanzuckerberg/napari-hub-cli/blob/develop/docs/dev/architecture.md) for developer documentation about the internal workings of the napari hub CLI.
